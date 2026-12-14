@@ -918,3 +918,108 @@ body.dark-theme .about-photo {
 .project-card a:hover {
     background: #0056b3;
 }
+/* =====================================
+   CONTACT SECTION ENHANCEMENT
+===================================== */
+
+/* Contact Information Links */
+
+.info-card a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+    overflow-wrap: anywhere;
+}
+
+.info-card a:hover {
+    color: var(--primary-dark);
+    text-decoration: underline;
+}
+
+/* Contact Form */
+
+#contact-form {
+    width: 100%;
+    max-width: 550px;
+}
+
+#contact-form label {
+    font-size: 14px;
+    margin-bottom: -6px;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border-radius: 9px;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+#contact-form textarea {
+    min-height: 140px;
+}
+
+/* Submit Button */
+
+#submit-btn {
+    width: 100%;
+    background: var(--primary);
+    color: white;
+    border-radius: 9px;
+    padding: 14px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+#submit-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+#submit-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Form Status Message */
+
+#form-status {
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 8px;
+    overflow-wrap: anywhere;
+}
+
+/* Keyboard Accessibility */
+
+.info-card a:focus-visible,
+#submit-btn:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* Mobile Contact Design */
+
+@media (max-width: 480px) {
+
+    .info-card {
+        padding: 17px;
+    }
+
+    #contact-form {
+        max-width: 100%;
+    }
+
+    #submit-btn {
+        padding: 13px;
+    }
+
+    .info-card p {
+        overflow-wrap: anywhere;
+    }
+}
